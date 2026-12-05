@@ -1,5 +1,5 @@
 // const API_URL = 'http://127.0.0.1:8000/predict';
-const API_URL = 'https://mental-health-score-0t83.onrender.com';
+const API_URL = 'https://mental-health-score-0t83.onrender.com/predict';
 const form = document.getElementById('form');
 const submitBtn = document.getElementById('submit');
 const label = document.getElementById('label');
@@ -78,7 +78,7 @@ form.addEventListener('submit', async e => {
       animateScore(body.predicted_mental_health_Score);
     }
   } catch {
-    showError('Cannot reach the API at http://127.0.0.1:8000. Make sure uvicorn is running.');
+    showError('Cannot reach the prediction API. Please try again later.');
   } finally {
     setLoading(false);
   }
